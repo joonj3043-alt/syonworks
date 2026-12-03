@@ -3731,3 +3731,12 @@ body[data-page="support"] .support-services .support-card h3,
 body[data-page="support"] .support-services .support-card p { text-align: center; width: 100%; }
 body[data-page="support"] .support-services .support-status { align-self: center; margin-top: auto; }
 body[data-page="support"] .support-services .support-note { text-align: center; }
+
+/* Language selector and email contact only */
+.syon-language{display:inline-flex;align-items:center;gap:4px;flex:0 0 auto;color:inherit;position:relative;white-space:nowrap}
+.syon-language select{font:inherit;font-size:12px;color:inherit;background:transparent;border:0;max-width:88px;padding:5px 0;cursor:pointer}
+.syon-language select option{color:#172033;background:#fff}
+#syon-translate-engine{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);pointer-events:none}
+.syon-email-button{display:inline-flex;align-items:center;justify-content:center;border:1px solid #d7e2f4;background:#fff;color:#1265f3;text-decoration:none}
+@media(max-width:1200px){.header .nav-wrap:has(.syon-language){gap:14px}.header #navigation{gap:18px}}
+@media(max-width:760px){.header .nav-wrap:has(.syon-language){gap:7px}.syon-language{gap:1px}.syon-language svg{width:15px;height:15px}.syon-language select{font-size:11px;max-width:68px}.header .nav-wrap:has(.syon-language) .header-cta{padding-inline:8px;white-space:nowrap}.syon-email-button{margin-top:8px}}
