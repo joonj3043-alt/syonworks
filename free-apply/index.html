@@ -26,7 +26,6 @@ button.primary:hover{background:#0055dc}button.primary:focus-visible{outline:3px
 @media(max-width:500px){.card{border-radius:18px}.consent input{width:21px;height:21px}button.primary{min-height:65px}.lead{margin-bottom:32px}}
 .home-link{display:block;margin-top:22px;padding:19px 16px;text-align:center;border:1.5px solid #a8b5ce;border-radius:10px;background:#fff;color:#091c43;font-size:clamp(16px,2.2vw,20px);font-weight:750;text-decoration:none;letter-spacing:normal}.home-link:hover{background:#f4f8ff;border-color:#0866f7}.home-link:focus-visible{outline:3px solid #0866f7;outline-offset:3px}
 </style>
-<link rel="stylesheet" href="../language.css"/>
 </head>
 <body>
 <main class="card">
@@ -67,6 +66,5 @@ form.elements.consent.addEventListener('change',()=>result.hidden=true);
 document.querySelector('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(textarea.value);document.querySelector('#copy-status').textContent='내용을 복사했습니다.';}catch{textarea.focus();textarea.select();document.querySelector('#copy-status').textContent='내용을 선택했습니다. 복사해서 보내 주세요.';}});
 })();
 </script>
-<script defer src="../language.js"></script>
 </body>
 </html>

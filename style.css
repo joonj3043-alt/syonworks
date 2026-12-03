@@ -3731,7 +3731,3 @@ body[data-page="support"] .support-services .support-card h3,
 body[data-page="support"] .support-services .support-card p { text-align: center; width: 100%; }
 body[data-page="support"] .support-services .support-status { align-self: center; margin-top: auto; }
 body[data-page="support"] .support-services .support-note { text-align: center; }
-
-/* Language selector and email contact only */
-.syon-email-button{display:inline-flex;align-items:center;justify-content:center;border:1px solid #d7e2f4;background:#fff;color:#1265f3;text-decoration:none}
-@media(max-width:760px){.syon-email-button{margin-top:8px}}
